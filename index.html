@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tech Solutions - Single Page Website</title>
+
+    <style>
+        * {
+            margin: 0; padding: 0;
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        body { background: #f4f4f4; }
+
+        header {
+            background: #222;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 60px;
+            text-align: center;
+        }
+
+        #home {
+            background: #007bff;
+            color: #fff;
+            padding: 100px 20px;
+        }
+
+        #home .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: #000;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .content-box {
+            width: 80%;
+            margin: auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+            text-align: left;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #007bff;
+            color: #fff;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tech Solutions</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>Innovative Web Solutions</h2>
+    <p>We build fast and responsive websites.</p>
+    <a href="#services" class="btn">Explore Services</a>
+</section>
+
+<section id="about">
+    <div class="content-box">
+        <h2>About Us</h2>
+        <p>
+            Tech Solutions is a modern web development company offering clean,
+            fast, and mobile-friendly website solutions for businesses and individuals.
+        </p>
+    </div>
+</section>
+
+<section id="services">
+    <div class="content-box">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Website Development</li>
+            <li>Mobile App Development</li>
+            <li>Digital Marketing</li>
+            <li>Cloud Integration</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="content-box">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Tech Solutions | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
